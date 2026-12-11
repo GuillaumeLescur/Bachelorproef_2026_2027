@@ -1,0 +1,47 @@
+\section{Inleiding}
+\label{sec:inleiding}
+
+De zorgsector is een belangrijk doelwit voor cyberaanvallen \autocite{Chua2021}, met een hoog risico op het lekken van gevoelige patiëntgegevens en bedrijfsprocessen. Phishing\textsuperscript{*}\endnote{Phishing is een techniek binnen de cybercrime waarbij wordt geprobeerd gevoelige informatie los te weken van een slachtoffer, door zich voor te doen als een betrouwbare derde partij. \autocite{Leemreize2014}} vormt een grote bedreiging: onderzoek toont aan dat zorgpersoneel vaak onvoldoende voorbereid is om dergelijke aanvallen te herkennen \autocite{Adler2023}. De opkomst van generatieve artificiële intelligentie (GenAI)\textsuperscript{*}\endnote{De naam generatieve AI verwijst naar artificiële-intelli\-gen\-tie\-sys\-temen die geautomatiseerd content kunnen maken, op verzoek van een gebruiker. \autocite{Hamer2023}} maakt deze aanvallen bovendien steeds geavanceerder en moeilijker te detecteren. In dit kader blijkt zorgpersoneel vaak de zwakste schakel in de cybersecurityketen: medewerkers beschikken doorgaans over een beperkte technische achtergrond, terwijl ze wel toegang hebben tot gevoelige gegevens en kritieke systemen. Het gebrek aan bewustzijn en toegankelijke opleidingen vergroot deze kwetsbaarheid \autocite{Hore2024}. Dit onderzoek richt zich daarom op verpleegkundig en administratief personeel zonder IT-achtergrond in Vlaamse zorginstellingen, een groep die dagelijks met digitale systemen werkt, maar onzekerheid ervaart door snelle technologische veranderingen \autocite{Hore2024}. Studies tonen echter aan dat gerichte sensibilisering van deze doelgroep een significante impact kan hebben op hun weerbaarheid tegen phishing \autocite{Alhuwail2021}.
+\\
+\\
+\textbf{De centrale onderzoeksvraag is:}
+
+\begin{quote}
+  Hoe kan het verpleegkundig \& administratief zorgpersoneel in Vlaanderen efficiënt en duurzaam gesensibiliseerd worden om phishingaanvallen te herkennen en om gepast te reageren, rekening houdend met de impact van GenAI.
+\end{quote}
+
+Om een antwoord te vinden op de hoofdvraag werden er een aantal deelvragen opgesteld:
+
+\begin{enumerate}
+  \item Wat is de impact van generatieve artificiële intelligentie op phishingaanvallen binnen de zorgsector?
+  \item Wat zijn de meest voorkomende phishingaanvallen binnen de zorgsector in Vlaanderen?
+  \item Welke methodes en tools bestaan er om verpleegkundig \& administratief zorgpersoneel te sensibiliseren rond phishingaanvallen?
+  \item Hoe kan een sensibiliseringskader op maat van verpleegkundig \& administratief zorgpersoneel ontwikkeld worden, waarbij rekening gehouden wordt met hun beperkte tijd en digitale vaardigheden?
+  \item Welke methoden en technieken zijn nodig bij de ontwikkeling van het prototype van de trainingsapplicatie?
+  \item Welke factoren dragen bij aan het succesvol ontwikkelen van het prototype van de trainingsapplicatie?
+  \item Welke impact heeft een doelgerichte sensibilisering op de bewustwording en het gedrag van verpleegkundig \& administratief zorgpersoneel?
+\end{enumerate}
+
+Dit onderzoek heeft als doel: “Het ontwikkelen, testen en evalueren van een prototype van een trainingsapplicatie waarmee verpleegkundig en administratief zorgpersoneel in Vlaanderen GenAI-versterkte phishingaanvallen kan herkennen en afweren, met minimale impact op hun dagelijkse werkzaamheden.”
+De doelstelling is:
+
+
+\begin{itemize}
+  \item \textbf{Specifiek}: Een prototype van een trainingsapplicatie uit\-wer\-ken voor het sensibiliseren het verplegend \& administratief zorgpersoneel in Vlaanderen.
+  \item \textbf{Meetbaar}: Het resultaat van het prototype van de trainingsapplicatie wordt gedocumenteerd en getest in ten minste één zorginstelling anders dan de twee zorginstellingen waarmee het prototype tot stand is gekomen. Deze datapunten worden bijgehouden in een dataset.
+  \item \textbf{Aanvaardbaar}: De implementatie van het prototype van de trainingsapplicatie houdt rekening met de digitale vaardigheden en de werkdruk van het verpleegkundig \& administratief zorgpersoneel en heeft een minimale impact op hun dagelijkse routine.
+  \item \textbf{Realistisch}: Het onderzoek richt zich specifiek op phishing met GenAI en de applicatie is gebaseerd op reeds bestaande sensibiliseringspakketten.
+  \item \textbf{Tijdsgebonden}: Het onderzoek wordt uitgevoerd binnen het academiejaar 2025-2026, met een eindrapport en een prototype van een trainingsapplicatie beschikbaar tegen mei 2026.
+\end{itemize}
+
+Het concrete eindresultaat van dit onderzoek zal bestaan uit:
+
+\begin{enumerate}
+  \item Een rapport met de bevindingen uit de literatuurstudie en het praktijkgericht onderzoek.
+  \item Een sensibiliseringskader en een prototype van een trainingsapplicatie specifiek voor het verpleegkundig \& administratief zorgpersoneel, ontwikkeld in samenwerking met twee zorginstellingen.
+  \item Een dataset op basis van het testen van het prototype in een andere zorginstelling dan de instellingen waarmee het werd ontwikkeld.
+  \item De resultaten van de effectiviteitsmeting van het prototype, gebaseerd op bestaande phishingsimulaties in de zorginstelling waar de implementatie en tests plaatsvinden.
+\end{enumerate}
+
+Dit onderzoek heeft een relevantie omdat het een bijdrage levert aan de bescherming van patiëntgegevens in een periode waarin cyberaanvallen in de zorgsector toenemen. 
+\autocite{Theocharidou2023}.

@@ -1,0 +1,10 @@
+\babel@toc {dutch}{}\relax 
+\contentsline {section}{\numberline {1}Inleiding}{1}{section.1}%
+\contentsline {section}{\numberline {2}Literatuurstudie}{3}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Cyberdreiging in de zorgsector}{3}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}De rol van GenAI in phishingaanvallen}{3}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Sensibiliseringsstrategieën: wat werkt en wat ontbreekt}{3}{subsection.2.3}%
+\contentsline {section}{\numberline {3}Methodologie}{3}{section.3}%
+\contentsline {section}{\numberline {4}Verwachte resultaten}{4}{section.4}%
+\contentsfinish 
+\contentsline {section}{\numberline {5}Discussie en conclusie}{5}{section.5}%

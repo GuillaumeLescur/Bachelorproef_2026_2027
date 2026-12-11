@@ -1,0 +1,247 @@
+% ==============================================================================
+% Paper Research Methods: onderzoeksvoorstel
+% ==============================================================================
+
+\documentclass{hogent-article}
+
+\usepackage{endnotes}
+
+% hyphenation
+\hyphenation{AI-ge-dre-ven phi-sh-ing-aan-val-len ran-som-ware-aan-val-len}
+
+% Invoegen bibliografiebestand
+\addbibresource{references.bib}
+
+% Informatie over de opleiding, het vak en soort opdracht
+\studyprogramme{Professionele bachelor toegepaste informatica}
+\course{Bachelorproef}
+\assignmenttype{Paper: Onderzoeksvoorstel}
+\academicyear{2026-2027}
+
+\title{Impact van generatieve artificiële intelligentie op cybersecuritybedreigingen in de zorgsector en mogelijke oplossingen}
+
+\author{Guillaume Lescur}
+\email{guillaume.lescur@student.hogent.be}
+
+\specialisation{Cybersecurity \& Data Engineering en AI}
+
+\keywords{Cybersecurity, generatieve AI, zorgsector, phishing}
+
+\begin{document}
+
+\begin{abstract}
+
+
+In de Vlaamse zorgsector is het risico op cyberaanvallen groot. Phishing, versterkt door generatieve artificiële intelligentie (GenAI), vormt hierbij een belangrijke nieuwe dreiging voor de patiëntgegevens en zorgcontinuïteit. Niet-IT-geschoold zorg- en administratief personeel is daarbij een kwetsbare groep, maar door de hoge werkdruk in deze sector is het organiseren van regelmatige opleidingen moeilijk. Dit onderzoeksvoorstel richt zich op het ontwikkelen van een sensibiliseringskader dat inspeelt op de noden en praktische beperkingen van de zorgsector. Op basis van een literatuurstudie en praktijkonderzoek wordt een prototype van een trainingsapplicatie ontwikkeld.
+
+Onze doelstelling is: “Het verpleegkundig \& administratief zorgpersoneel herkent GenAI-versterkte phishingaanvallen en kan deze maximaal tegenhouden, zodat de impact op de dagelijkse routines geminimaliseerd wordt.”
+
+De onderzoeksvraag luidt: “Hoe kan het verpleegkundig \& administratief zorgpersoneel in Vlaanderen efficiënt en duurzaam gesensibiliseerd worden om phishingaanvallen te herkennen en om gepast te reageren, rekening houdend met de impact van GenAI.”
+
+Het traject bestaat uit vijf fasen: Allereerst zal er een literatuurstudie uitgevoerd worden rond GenAI-versterkte phishingaanvallen in zorginstellingen. Vervolgens gaan we samen met twee ziekenhuizen de noden, zorgen en wensen in kaart brengen om op basis daarvan een prototype van een trainingsapplicatie te ontwikkelen en in kaart brengen welke beveiligingsmaatregelen al genomen worden. We bekijken ook of deze beveiligingsmaatregelen voldoende zijn. Het prototype wordt daarna getest bij een zorginstelling die niet bij de ontwikkeling betrokken was. Ten slotte wordt de impact van de trainingsapplicatie geëvalueerd.
+
+Er wordt verwacht dat het bewustzijn rond phishingaanvallen zal stijgen met circa 15\% en dat de klikcijfers bij de phishingsimulaties dalen met ongeveer 10\%. De zorginstelling zal een bruikbaar systeem hebben om het niet-IT-geschoold zorg- en administratief personeel te wapenen tegen deze nieuwe dreiging van GenAI-versterkte phishingaanvallen. Ook zal er een dataset gemaakt worden op basis van het testen van het prototype van de trainingsapplicatie, die voor toekomstige referenties gebruikt kan worden.
+
+Concluderend levert dit onderzoek een onmiddellijk implementeerbaar sensibiliseringskader met daarin een prototype van de trainingsapplicatie op dat het verpleegkundig \& administratief zorgpersoneel ondersteunt. Zo draagt dit onderzoek bij aan de cybersecurity in de Vlaamse zorgsector.
+
+
+\end{abstract}
+
+\tableofcontents
+
+\bigskip
+
+\section{Inleiding}
+\label{sec:inleiding}
+
+De zorgsector is een belangrijk doelwit voor cyberaanvallen \autocite{Chua2021}, met een hoog risico op het lekken van gevoelige patiëntgegevens en bedrijfsprocessen. Phishing\textsuperscript{*}\endnote{Phishing is een techniek binnen de cybercrime waarbij wordt geprobeerd gevoelige informatie los te weken van een slachtoffer, door zich voor te doen als een betrouwbare derde partij. \autocite{Leemreize2014}} vormt een grote bedreiging: onderzoek toont aan dat zorgpersoneel vaak onvoldoende voorbereid is om dergelijke aanvallen te herkennen \autocite{Adler2023}. De opkomst van generatieve artificiële intelligentie (GenAI)\textsuperscript{*}\endnote{De naam generatieve AI verwijst naar artificiële-intelli\-gen\-tie\-sys\-temen die geautomatiseerd content kunnen maken, op verzoek van een gebruiker. \autocite{Hamer2023}} maakt deze aanvallen bovendien steeds geavanceerder en moeilijker te detecteren. In dit kader blijkt zorgpersoneel vaak de zwakste schakel in de cybersecurityketen: medewerkers beschikken doorgaans over een beperkte technische achtergrond, terwijl ze wel toegang hebben tot gevoelige gegevens en kritieke systemen. Het gebrek aan bewustzijn en toegankelijke opleidingen vergroot deze kwetsbaarheid \autocite{Hore2024}. Dit onderzoek richt zich daarom op verpleegkundig en administratief personeel zonder IT-achtergrond in Vlaamse zorginstellingen, een groep die dagelijks met digitale systemen werkt, maar onzekerheid ervaart door snelle technologische veranderingen \autocite{Hore2024}. Studies tonen echter aan dat gerichte sensibilisering van deze doelgroep een significante impact kan hebben op hun weerbaarheid tegen phishing \autocite{Alhuwail2021}.
+\\
+\\
+\textbf{De centrale onderzoeksvraag is:}
+
+\begin{quote}
+  Hoe kan het verpleegkundig \& administratief zorgpersoneel in Vlaanderen efficiënt en duurzaam gesensibiliseerd worden om phishingaanvallen te herkennen en om gepast te reageren, rekening houdend met de impact van GenAI.
+\end{quote}
+
+Om een antwoord te vinden op de hoofdvraag werden er een aantal deelvragen opgesteld:
+
+\begin{enumerate}
+  \item Wat is de impact van generatieve artificiële intelligentie op phishingaanvallen binnen de zorgsector?
+  \item Wat zijn de meest voorkomende phishingaanvallen binnen de zorgsector in Vlaanderen?
+  \item Welke methodes en tools bestaan er om verpleegkundig \& administratief zorgpersoneel te sensibiliseren rond phishingaanvallen?
+  \item We gaan na of de huidige validatieregels en cybermaatregelen met betrekking tot phishing, met de focus op telefonische communicatie en mailverkeer afdoend zijn. Indien dit ogenschijndelijk het geval is, werken we een testtool uit met het opzet de bevestiging te staven. Indien neen, hoe kunnen deze verbeterd worden?
+  \item Hoe kan een sensibiliseringskader op maat van verpleegkundig \& administratief zorgpersoneel ontwikkeld worden, waarbij rekening gehouden wordt met hun beperkte tijd en digitale vaardigheden?
+  \item Welke methoden en technieken zijn nodig bij de ontwikkeling van het prototype van de trainingsapplicatie?
+  \item Welke factoren dragen bij aan het succesvol ontwikkelen van het prototype van de trainingsapplicatie?
+  \item Welke impact heeft een doelgerichte sensibilisering op de bewustwording en het gedrag van verpleegkundig \& administratief zorgpersoneel?
+\end{enumerate}
+
+Dit onderzoek heeft als doel: “Het ontwikkelen, testen en evalueren van een prototype van een trainingsapplicatie waarmee verpleegkundig en administratief zorgpersoneel in Vlaanderen GenAI-versterkte phishingaanvallen kan herkennen en afweren, met minimale impact op hun dagelijkse werkzaamheden.”
+De doelstelling is:
+
+
+\begin{itemize}
+  \item \textbf{Specifiek}: Een prototype van een trainingsapplicatie uit\-wer\-ken voor het sensibiliseren het verplegend \& administratief zorgpersoneel in Vlaanderen.
+  \item \textbf{Meetbaar}: Het resultaat van het prototype van de trainingsapplicatie wordt gedocumenteerd en getest in ten minste één zorginstelling anders dan de twee zorginstellingen waarmee het prototype tot stand is gekomen. Deze datapunten worden bijgehouden in een dataset.
+  \item \textbf{Aanvaardbaar}: De implementatie van het prototype van de trainingsapplicatie houdt rekening met de digitale vaardigheden en de werkdruk van het verpleegkundig \& administratief zorgpersoneel en heeft een minimale impact op hun dagelijkse routine.
+  \item \textbf{Realistisch}: Het onderzoek richt zich specifiek op phishing met GenAI en de applicatie is gebaseerd op reeds bestaande sensibiliseringspakketten.
+  \item \textbf{Tijdsgebonden}: Het onderzoek wordt uitgevoerd binnen het academiejaar 2025-2026, met een eindrapport en een prototype van een trainingsapplicatie beschikbaar tegen mei 2026.
+\end{itemize}
+
+Het concrete eindresultaat van dit onderzoek zal bestaan uit:
+
+\begin{enumerate}
+  \item Een rapport met de bevindingen uit de literatuurstudie en het praktijkgericht onderzoek.
+  \item Een sensibiliseringskader en een prototype van een trainingsapplicatie specifiek voor het verpleegkundig \& administratief zorgpersoneel, ontwikkeld in samenwerking met twee zorginstellingen.
+  \item Een dataset op basis van het testen van het prototype in een andere zorginstelling dan de instellingen waarmee het werd ontwikkeld.
+  \item De resultaten van de effectiviteitsmeting van het prototype, gebaseerd op bestaande phishingsimulaties in de zorginstelling waar de implementatie en tests plaatsvinden.
+\end{enumerate}
+
+Dit onderzoek heeft een relevantie omdat het een bijdrage levert aan de bescherming van patiëntgegevens in een periode waarin cyberaanvallen in de zorgsector toenemen. 
+\autocite{Theocharidou2023}.
+
+\section{Literatuurstudie}%
+\label{sec:literatuurstudie}
+
+Deze literatuurstudie brengt de problematiek van phishing en cybersecurity in de zorgsector in kaart alsook de impact van GenAI op deze problematiek. De studie focust op niet-IT-geschoold zorg- en administratief personeel.
+
+\subsection{Cyberdreiging in de zorgsector}
+De zorgsector is een belangrijk doelwit voor cyberaanvallen \autocite{Theocharidou2023}. De combinatie van waardevolle patiëntgegevens, een sterke afhankelijkheid van digitale tools, hoge werkdruk en beperkte kennis bij personeel \autocite{Yeng2022} maakt organisaties extra kwetsbaar. Vooral phishing, inclusief smishing\textsuperscript{*}\endnote{Smishing is phishing via SMS. \autocite{Decraene2021}}, en social engineering\textsubscript{*}\endnote{Social engineering is het doelgericht manipuleren van mensen om vertrouwelijke informatie te verkrijgen of acties uit te voeren die de beveiliging in gevaar brengen. \autocite{Bullee2018}} worden vaak ingezet om toegang te verkrijgen tot zorgnetwerken \autocite{Bullee2018,Chua2021}. De menselijke factor blijkt hierbij de zwakste schakel: in een Chanees onderzoek klikte 61\% van de zorgmedewerkers op een kwaadaardige link in een smishingbericht, waarbij werkdruk en urgentie een belangrijke rol speelden \autocite{Yeng2022}.
+
+\begin{figure}[h!]
+  \includegraphics[width=\columnwidth]{img/YengChart}
+  \caption{\label{fig:phishing click statistics}Klikgedrag in smishing-simulaties bij zorgmedewerkers \autocite{Yeng2022}.}
+\end{figure}
+
+\subsection{De rol van GenAI in phishingaanvallen}
+GenAI verlaagt de drempel voor  het opzetten van geloofwaardige, gepersonaliseerde en grootschalige phishingaanvallen. Teksten, beelden en audio kunnen snel en consistent op maat worden gegenereerd, terwijl de selectie van doelwitten en de coördinatie van aanvallen steeds verder geautomatiseerd verlopen \autocite{Besic2023,Schmitt2024}. Deze verschuiving vergroot de kans dat traditioneel gebruikte waarschuwingsindicatoren (taalfouten, inconsistenties) minder behulpzaam zijn, en dat generieke trainingen on\-vol\-doen\-de houvast bieden voor dit soort aanvallen.
+
+\subsection{Sensibiliseringsstrategieën: wat werkt en wat ontbreekt}
+Onderzoek toont dat security-awarenesstrainingen overwegend positieve effecten hebben, maar vaak kampen met kleine steekproeven en zwakke onderzoeksdesigns \autocite{Prümmer2024}. Niet-IT-personeel, zoals administratieve en zorgmedewerkers, wordt bovendien minder goed bereikt \autocite{Adler2023}. Terwijl AI-gestuurde detectie tegen phishing vooruitgang boekt, blijven praktische leermiddelen die passen bij de hoge werkdruk in de zorg schaars \autocite{Mohamed2024}. Dit onderstreept de nood aan trainingsapplicaties die weinig tijd vragen, eenvoudig aanpasbaar zijn en inspelen op actuele dreigingen in de zorgcontext.
+
+\subsection*{Conclusie literatuurstudie}
+\begin{sloppypar}
+  Uit de literatuurstudie komen drie belangrijke punten naar voren die richtinggevend zijn voor dit onderzoeksvoorstel. Ten eerste blijkt phishing, inclusief smishing, een dominante aanvalsmethode in de zorgsector. Ten tweede maakt GenAI het mogelijk om social-engineeringcampagnes van hogere kwaliteit, sterk gepersonaliseerd en op grotere schaal uit te voeren. Als laatste punt zien we dat sensibiliseringsaanpakken niet altijd de beoogde doelgroep bereiken, en hen onvoldoende voorbereiden op de nieuwe GenAI-taktieken. 
+\end{sloppypar}
+
+\section{Methodologie}%
+\label{sec:methodologie}
+
+% TODO: (fase 5 - methodologie)
+Het onderzoek is opgedeeld in seven fasen. We gaan hiervoor een agile aanpak toepassen.
+
+\subsubsection*{Fase 1: Selectie zorginstellingen}
+
+\noindent
+\textbf{Activiteiten:} Inventarisatie van casussen van recente onderschepte en/of geslaagde phishingaanvallen bij twee Vl\-aam\-se zorginstellingen. Selecteren van één zorginstelling die reeds phishingsimulaties bij het personeel uitvoert, gerichte campagnes opzet en relevante data verzamelt. Dit maakt het mogelijk om resultaten voor en na implementatie te vergelijken.
+\\
+\noindent
+\textbf{Deliverables:} Een inventaris van 15 onderschepte en/of geslaagde recente phishingaanvallen bij Vla\-amse zorginstellingen en een samenwerking met een zorginstelling in Vlaanderen voor de implementatie en evaluatie van de sensibiliseringsapp, alsook een bevestiging van twee zorginstellingen voor de ontwikkeling van een sensibiliseringsaanpak.
+\\
+\noindent
+\textbf{Onderzoekstechnieken:} Interviews zullen afgenomen worden met de cybersecurityexperts. Er wordt een literatuurstudie uitgevoerd om de documentatie van het ziekenhuis door te nemen. Log- en data-analyse zal gebruikt worden om de huidige interceptie van phishingaanvallen te analyseren. De interactie met patiënten via telefonische communicatie en via mail worden geobserveerd.
+
+\subsubsection*{Fase 2: Research rond huidige validatieregels en cybermaatregelen in zorginstellingen}
+
+\noindent
+\textbf{Activiteiten:} Inventarisatie van de huidige validatieregels voor telefonische communicatie en van de cybermaatregelen rond mailverkeerd. Onderzoeken en testen of deze maatregelen afdoend zijn en zo nodig een voorstel maken voor verbeterde maatregelen.
+\\
+\noindent
+\textbf{Deliverables:} Een verslag met de waarnemingen, conclusies en mogelijkse verbeterpunten die waargenomen geweest zijn tijdens dit onderzoek. Indien er geen verbeterpunten zijn wordt een testtool opgeleverd.
+\\
+\noindent
+\textbf{Onderzoekstechnieken:} Interviews zullen afgenomen worden met de cybersecurityexperts. Er wordt een literatuurstudie uitgevoerd om de documentatie van het ziekenhuis door te nemen. Log- en data-analyse zal gebruikt worden om de huidige interceptie van phishingaanvallen te analyseren. De interactie met patiënten via telefonische communicatie en via mail worden geobserveerd.
+
+\subsubsection*{Fase 3: Literatuurstudie}
+
+\noindent
+\textbf{Activiteiten:} Verzamelen van relevante bronnen omtrent phishing en GenAI in de zorgsector, en het opstellen van een inventaris met reeds uitgewerkte sensibiliseringsaanpakken omtrent GenAI-versterkte phishing.
+\\
+\noindent
+\textbf{Deliverables:} Literatuurlijst met relevante bronnen en rapporten en een uitgewerkte inventaris met minstens 4 uitgewerkte sensibiliseringsaanpakken.
+\\
+\noindent
+\textbf{Onderzoekstechnieken:} Opzoeken en selecteren van wetenschappelijke artikels en vakgerelateerde rapporten, alsook het inventariseren van reeds bestaande vormen van sensibilisering.
+
+\subsubsection*{Fase 4: Conceptontwikkeling}
+
+\noindent
+\textbf{Activiteiten:} Uitwerken van een sensibiliseringsaanpak aan de hand van een eenvoudige webapp met informatie omtrent GenAI versterkte phishing op basis van de onderzochte sensibiliseringsaanpakken gevonden bij de literatuurstudie en inventarisatie.
+\\
+\noindent
+\textbf{Deliverable:} Een uitgewerkte bruikbare webapp voor de gekozen zorginstelling.
+\\
+\noindent
+\textbf{Onderzoekstechnieken:} Ontwerp van een eenvoudig te gebruiken webapp aan de hand van standaard UI/UX praktijken, gebaseerd op open source code.
+
+\subsubsection*{Fase 5: Implementatie \& datacollectie}
+
+\noindent
+\textbf{Activiteiten:} De webapplicatie wordt open gesteld voor het zorg- en administratief personeel in een derde ziekenhuis die niet betrokken was bij de ontwikkeling van het prototype. De bestaande phishingsimulaties blijven ongewijzigd doorlopen om vergelijkbaarheid zoveel mogelijk te waarborgen.
+\\
+\noindent
+\textbf{Deliverable:} Een uitgerolde en gedocumenteerde prototype van de trainingsapplicatie
+\\
+\noindent
+\textbf{Onderzoekstechnieken:} Vragen aan personeel om minstens vier keer de app te gebruiken binnen een termijn van twee weken.
+
+\subsubsection*{Fase 6: Analyse \& optimalisatie}
+
+\noindent
+\textbf{Activiteiten:} De resultaten van de phishingsimulaties na de implementatie worden verzameld en geanalyseerd. Hierbij wordt gekeken naar het aantal correcte herkenningen en het aantal foutieve kliks. Vervolgens worden deze resultaten vergeleken met de cijfers van voor de implementatie. Op basis van de analyse kan de app verder geoptimaliseerd worden.
+\\
+\noindent
+\textbf{Deliverable:} Er wordt een analyseverslag gemaakt met een overzicht van de verzamelde data, en de manier hoe deze bekomen wordt.
+\\
+\noindent
+\textbf{Onderzoekstechnieken:} Statistische toetsmethodes zoals chi-kwadraat toets en andere relevante technieken.
+
+\subsubsection*{Fase 7: Eindrapportage \& verdediging}
+
+\noindent
+\textbf{Activiteiten:} Schrijven van de bachelorproef met alle relevante bijlage en het voorbereiden van de eindverdediging.
+\\
+\textbf{Deliverable:} Bachelorproef en presentatie voor de eindverdediging.
+
+\subsubsection*{Planningsoverzicht}
+
+\begin{itemize}
+  \item Fase 1: 3 werkdagen
+  \item Fase 2: 3 werkdagen
+  \item Fase 3: 8 werkdagen
+  \item Fase 4: 7 werkdagen
+  \item Fase 5: 1 werkdag
+  \item Fase 6: 2 werkdagen
+  \item Fase 7: 8 werkdagen
+\end{itemize}
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=\columnwidth]{img/gantt_agile.png}
+  \caption{\label{fig:Gantt-chart}Gantt-diagram van de projectplanning.}
+\end{figure}
+
+
+\section{Verwachte resultaten}%
+\label{sec:verwachte-resultaten}
+ 
+Op basis van de literatuurstudie verwachten we dat de trainingsapplicatie leidt tot een kennisstijging, met name een toename van de bewustwording rond phishing van circa 15\% \autocite{Prümmer2024}, en tot een gedragsverbetering, namelijk een daling van het klikpercentage op phishingsimulatiemails met ongeveer 10\%. Daarnaast voorzien we een data-opbrengst van minimaal 100 interacties met de trainingsapplicatie, en met phishingsimulaties, wat een robuuste analyse mogelijk maakt (paired t-test, $\alpha = 0{,}05$).
+ 
+\section{Discussie en conclusie}%
+\label{sec:discussie-conclusie}
+ 
+Dit praktijkgericht onderzoeksvoorstel biedt Vl\-aamse zorginstellingen volgende voordelen:
+
+Dit onderzoek levert een onmiddellijk implementeerbaar sensibiliseringskader, dit omvat een prototype van een trainingsapplicatie dat het verpleegkundig \& administratief zorgpersoneel ondersteunt met een zo min mogelijke belasting op hun dagelijkse routines. Op deze manier kan er – na optimalisatie en door verdere uitrol van de trainingsapplicatie - een bijdrage geleverd worden aan de verhoging van de cybersecurity (meer specifiek in het kader van phishing \& GenAI) in de Vlaamse zorgsector.
+De maatschappelijk meerwaarde ligt in de betere bescherming van patiëntgegevens en een robuustere cybersecurity van zorginstellingen. Dit gaat gepaard met een verminderd risico op incidenten en een grotere betrouwbaarheid van de dienstverlening. Vanuit IT-perspectief versterkt dit praktijkgericht onderzoek het inzicht van zorgmedewerkers in de werking en risico's van GenAI-versterkte phishingaanvallen en verbetert dit hun handelingsbekwaamheid bij het herkennen en afweren van dergelijke dreigingen. Daarmee draagt dit onderzoek bij aan een veiligere zorgsector, waarin administratief en zorgpersoneel beter zijn voorbereid en adequaat kunnen handelen wanneer ze met dergelijke aanvallen worden geconfronteerd.
+
+
+\begingroup
+  \sloppy
+  \printbibliography[heading=bibintoc]
+\endgroup
+
+\section*{Eindnoten}
+\theendnotes
+
+\end{document}

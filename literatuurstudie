@@ -1,0 +1,21 @@
+\section{Literatuurstudie}%
+\label{sec:literatuurstudie}
+
+Deze literatuurstudie brengt de problematiek van phishing en cybersecurity in de zorgsector in kaart alsook de impact van GenAI op deze problematiek. De studie focust op niet-IT-geschoold zorg- en administratief personeel.
+
+\subsection{Cyberdreiging in de zorgsector}
+De zorgsector is een belangrijk doelwit voor cyberaanvallen \autocite{Theocharidou2023}. De combinatie van waardevolle patiëntgegevens, een sterke afhankelijkheid van digitale tools, hoge werkdruk en beperkte kennis bij personeel \autocite{Yeng2022} maakt organisaties extra kwetsbaar. Vooral phishing, inclusief smishing\textsuperscript{*}\endnote{Smishing is phishing via SMS. \autocite{Decraene2021}}, en social engineering\textsubscript{*}\endnote{Social engineering is het doelgericht manipuleren van mensen om vertrouwelijke informatie te verkrijgen of acties uit te voeren die de beveiliging in gevaar brengen. \autocite{Bullee2018}} worden vaak ingezet om toegang te verkrijgen tot zorgnetwerken \autocite{Bullee2018,Chua2021}. De menselijke factor blijkt hierbij de zwakste schakel: in een Chanees onderzoek klikte 61\% van de zorgmedewerkers op een kwaadaardige link in een smishingbericht, waarbij werkdruk en urgentie een belangrijke rol speelden \autocite{Yeng2022}.
+
+\begin{figure}[h!]
+  \includegraphics[width=\columnwidth]{img/YengChart}
+  \caption{\label{fig:phishing click statistics}Klikgedrag in smishing-simulaties bij zorgmedewerkers \autocite{Yeng2022}.}
+\end{figure}
+
+\subsection{De rol van GenAI in phishingaanvallen}
+GenAI verlaagt de drempel voor  het opzetten van geloofwaardige, gepersonaliseerde en grootschalige phishingaanvallen. Teksten, beelden en audio kunnen snel en consistent op maat worden gegenereerd, terwijl de selectie van doelwitten en de coördinatie van aanvallen steeds verder geautomatiseerd verlopen \autocite{Besic2023,Schmitt2024}. Deze verschuiving vergroot de kans dat traditioneel gebruikte waarschuwingsindicatoren (taalfouten, inconsistenties) minder behulpzaam zijn, en dat generieke trainingen on\-vol\-doen\-de houvast bieden voor dit soort aanvallen.
+
+\subsection{Sensibiliseringsstrategieën: wat werkt en wat ontbreekt}
+Onderzoek toont dat security-awarenesstrainingen overwegend positieve effecten hebben, maar vaak kampen met kleine steekproeven en zwakke onderzoeksdesigns \autocite{Prümmer2024}. Niet-IT-personeel, zoals administratieve en zorgmedewerkers, wordt bovendien minder goed bereikt \autocite{Adler2023}. Terwijl AI-gestuurde detectie tegen spear-phishing vooruitgang boekt, blijven praktische leermiddelen die passen bij de hoge werkdruk in de zorg schaars \autocite{Mohamed2024}. Dit onderstreept de nood aan trainingsapplicaties die weinig tijd vragen, eenvoudig aanpasbaar zijn en inspelen op actuele dreigingen in de zorgcontext.
+
+\subsection*{Conclusie literatuurstudie}
+Uit de literatuurstudie komen drie belangrijke punten naar voren die richtinggevend zijn voor dit onderzoeksvoorstel. Ten eerste blijkt phishing, inclusief smishing, een dominante aanvalsmethode in de zorgsector. Ten tweede maakt GenAI het mogelijk om social-engineeringcampagnes van hogere kwaliteit, sterk gepersonaliseerd en op grotere schaal uit te voeren. Als laatste punt zien we dat sensibiliseringsaanpakken niet altijd de beoogde doelgroep bereiken, en hen onvoldoende voorbereiden op de nieuwe GenAI-taktieken. 
