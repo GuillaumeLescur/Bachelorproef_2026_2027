@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.12.11)  11 DEC 2026 11:07
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.12.11)  11 DEC 2026 11:39
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1526,26 +1526,26 @@ Package babel Info: 'dutch' activates 'dutch' shorthands.
 )
 \openout1 = `LescurGuillaume_Bachelorproefvoorstel_2026.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
 Package biblatex Info: Trying to load language 'dutch' -> 'dutch-apa'...
 Package biblatex Info: ... file 'dutch-apa.lbx' found.
 
@@ -1574,12 +1574,12 @@ Package biblatex Info: ... file 'LescurGuillaume_Bachelorproefvoorstel_2026.bbl
 ' not found.
 
 No file LescurGuillaume_Bachelorproefvoorstel_2026.bbl.
-Package biblatex Info: Reference section=0 on input line 30.
-Package biblatex Info: Reference segment=0 on input line 30.
+Package biblatex Info: Reference section=0 on input line 35.
+Package biblatex Info: Reference segment=0 on input line 35.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 30.
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 35.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 30.
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 35.
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
 *geometry* verbose mode - [ preamble ] result:
@@ -1614,26 +1614,26 @@ LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Package hyperref Info: Link coloring ON on input line 30.
+Package hyperref Info: Link coloring ON on input line 35.
 (LescurGuillaume_Bachelorproefvoorstel_2026.out)
 (LescurGuillaume_Bachelorproefvoorstel_2026.out)
 \@outlinefile=\write5
 \openout5 = `LescurGuillaume_Bachelorproefvoorstel_2026.out'.
 
 LaTeX Font Info:    Font shape `TU/FiraMath(2)/m/n' will be
-(Font)              scaled to size 9.00096pt on input line 48.
+(Font)              scaled to size 9.00096pt on input line 53.
 LaTeX Font Info:    Font shape `TU/FiraMath(2)/m/n' will be
-(Font)              scaled to size 6.00064pt on input line 48.
+(Font)              scaled to size 6.00064pt on input line 53.
 LaTeX Font Info:    Font shape `TU/FiraMath(2)/m/n' will be
-(Font)              scaled to size 5.00053pt on input line 48.
+(Font)              scaled to size 5.00053pt on input line 53.
 LaTeX Font Info:    Font shape `TU/FiraMath(3)/m/n' will be
-(Font)              scaled to size 8.99904pt on input line 48.
+(Font)              scaled to size 8.99904pt on input line 53.
 LaTeX Font Info:    Font shape `TU/FiraMath(3)/m/n' will be
-(Font)              scaled to size 5.99936pt on input line 48.
+(Font)              scaled to size 5.99936pt on input line 53.
 LaTeX Font Info:    Font shape `TU/FiraMath(3)/m/n' will be
-(Font)              scaled to size 4.99947pt on input line 48.
+(Font)              scaled to size 4.99947pt on input line 53.
 Package mdframed Info: mdframed inside a box 
- mdframed uses option nobreak mdframed on input line 48.
+ mdframed uses option nobreak mdframed on input line 53.
 
 (LescurGuillaume_Bachelorproefvoorstel_2026.toc
 Overfull \hbox (4.46907pt too wide) in paragraph at lines 6--6
@@ -1646,41 +1646,41 @@ Overfull \hbox (4.46907pt too wide) in paragraph at lines 6--6
 
 
 
-LaTeX Warning: Citation 'Chua2021' on page 1 undefined on input line 57.
+LaTeX Warning: Citation 'Chua2021' on page 1 undefined on input line 62.
 
 LaTeX Font Info:    Font shape `TU/FiraMath(2)/m/n' will be
-(Font)              scaled to size 10.00107pt on input line 57.
+(Font)              scaled to size 10.00107pt on input line 62.
 LaTeX Font Info:    Font shape `TU/FiraMath(2)/m/n' will be
-(Font)              scaled to size 7.20076pt on input line 57.
+(Font)              scaled to size 7.20076pt on input line 62.
 LaTeX Font Info:    Font shape `TU/FiraMath(2)/m/n' will be
-(Font)              scaled to size 5.80061pt on input line 57.
+(Font)              scaled to size 5.80061pt on input line 62.
 LaTeX Font Info:    Font shape `TU/FiraMath(3)/m/n' will be
-(Font)              scaled to size 9.99893pt on input line 57.
+(Font)              scaled to size 9.99893pt on input line 62.
 LaTeX Font Info:    Font shape `TU/FiraMath(3)/m/n' will be
-(Font)              scaled to size 7.19922pt on input line 57.
+(Font)              scaled to size 7.19922pt on input line 62.
 LaTeX Font Info:    Font shape `TU/FiraMath(3)/m/n' will be
-(Font)              scaled to size 5.79938pt on input line 57.
+(Font)              scaled to size 5.79938pt on input line 62.
 \openout4 = `LescurGuillaume_Bachelorproefvoorstel_2026.ent'.
 
 
-LaTeX Warning: Citation 'Adler2023' on page 1 undefined on input line 57.
+LaTeX Warning: Citation 'Adler2023' on page 1 undefined on input line 62.
 
 
-LaTeX Warning: Citation 'Hore2024' on page 1 undefined on input line 57.
+LaTeX Warning: Citation 'Hore2024' on page 1 undefined on input line 62.
 
 
-LaTeX Warning: Citation 'Hore2024' on page 1 undefined on input line 57.
+LaTeX Warning: Citation 'Hore2024' on page 1 undefined on input line 62.
 
 
-LaTeX Warning: Citation 'Alhuwail2021' on page 1 undefined on input line 57.
+LaTeX Warning: Citation 'Alhuwail2021' on page 1 undefined on input line 62.
 
 
-Overfull \hbox (3.65234pt too wide) in paragraph at lines 57--61
+Overfull \hbox (3.65234pt too wide) in paragraph at lines 62--66
 \TU/Montserrat(2)/m/n/10 en administratief personeel zonder IT-achtergrond
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 57--61
+Underfull \hbox (badness 10000) in paragraph at lines 62--66
 
  []
 
@@ -1690,51 +1690,51 @@ File: img/HOGENT_Logo_Pos_rgb.png Graphic file (type bmp)
 
 
 ]
-Overfull \hbox (11.29904pt too wide) in paragraph at lines 76--77
+Overfull \hbox (11.29904pt too wide) in paragraph at lines 81--82
 \TU/Montserrat(2)/m/n/10 drag van verpleegkundig & administratief zorg-
  []
 
 
-Overfull \hbox (4.91237pt too wide) in paragraph at lines 79--81
+Overfull \hbox (4.91237pt too wide) in paragraph at lines 84--86
 \TU/Montserrat(2)/m/n/10 administratief zorgpersoneel in Vlaanderen GenAI-
  []
 
 
-Overfull \hbox (5.88235pt too wide) in paragraph at lines 85--86
+Overfull \hbox (5.88235pt too wide) in paragraph at lines 90--91
 \TU/Montserrat(2)/m/n/10 van de trainingsapplicatie wordt gedocumen-
  []
 
 
-Overfull \hbox (2.04236pt too wide) in paragraph at lines 88--89
+Overfull \hbox (2.04236pt too wide) in paragraph at lines 93--94
 \TU/Montserrat(2)/m/n/10 gevoerd binnen het academiejaar 2025-2026,
  []
 
 
-Overfull \hbox (8.99236pt too wide) in paragraph at lines 88--89
+Overfull \hbox (8.99236pt too wide) in paragraph at lines 93--94
 \TU/Montserrat(2)/m/n/10 een trainingsapplicatie beschikbaar tegen mei
  []
 
 
-Overfull \hbox (1.22903pt too wide) in paragraph at lines 95--96
+Overfull \hbox (1.22903pt too wide) in paragraph at lines 100--101
 \TU/Montserrat(2)/m/n/10 van een trainingsapplicatie specifiek voor het
  []
 
 
-Overfull \hbox (0.13904pt too wide) in paragraph at lines 97--98
+Overfull \hbox (0.13904pt too wide) in paragraph at lines 102--103
 []\TU/Montserrat(2)/m/n/10 De resultaten van de effectiviteitsmeting van
  []
 
 
-Overfull \hbox (1.12369pt too wide) in paragraph at lines 97--98
+Overfull \hbox (1.12369pt too wide) in paragraph at lines 102--103
 \TU/Montserrat(2)/m/n/10 het prototype, gebaseerd op bestaande phis-
  []
 
 
 LaTeX Warning: Citation 'Theocharidou2023' on page 2 undefined on input line 10
-1.
+6.
 
 
-Overfull \hbox (17.21457pt too wide) in paragraph at lines 100--102
+Overfull \hbox (17.21457pt too wide) in paragraph at lines 105--107
 \TU/Montserrat(2)/m/n/10 len in de zorgsector toenemen. ([]). 
  []
 
@@ -1742,125 +1742,125 @@ File: img/HOGENT_Logo_Pos_rgb.png Graphic file (type bmp)
 <img/HOGENT_Logo_Pos_rgb.png>
 [2]
 
-LaTeX Warning: Citation 'Theocharidou2023' on page 3 undefined on input line 10
-9.
+LaTeX Warning: Citation 'Theocharidou2023' on page 3 undefined on input line 11
+4.
 
 
-LaTeX Warning: Citation 'Yeng2022' on page 3 undefined on input line 109.
+LaTeX Warning: Citation 'Yeng2022' on page 3 undefined on input line 114.
 
 
-LaTeX Warning: Citation 'Bullee2018' on page 3 undefined on input line 109.
+LaTeX Warning: Citation 'Bullee2018' on page 3 undefined on input line 114.
 
 
-LaTeX Warning: Citation 'Chua2021' on page 3 undefined on input line 109.
+LaTeX Warning: Citation 'Chua2021' on page 3 undefined on input line 114.
 
 
-LaTeX Warning: Citation 'Yeng2022' on page 3 undefined on input line 109.
+LaTeX Warning: Citation 'Yeng2022' on page 3 undefined on input line 114.
 
 
-Overfull \hbox (8.71568pt too wide) in paragraph at lines 109--110
+Overfull \hbox (8.71568pt too wide) in paragraph at lines 114--115
 \TU/Montserrat(2)/m/n/10 en beperkte kennis bij personeel ([]) maakt
  []
 
 File: img/YengChart.jpg Graphic file (type bmp)
 <img/YengChart.jpg>
 
-LaTeX Warning: Citation 'Yeng2022' on page 3 undefined on input line 113.
+LaTeX Warning: Citation 'Yeng2022' on page 3 undefined on input line 118.
 
 
-LaTeX Warning: Citation 'Yeng2022' on page 3 undefined on input line 113.
+LaTeX Warning: Citation 'Yeng2022' on page 3 undefined on input line 118.
 
 
-LaTeX Warning: Citation 'Besic2023' on page 3 undefined on input line 117.
+LaTeX Warning: Citation 'Besic2023' on page 3 undefined on input line 122.
 
 
-LaTeX Warning: Citation 'Schmitt2024' on page 3 undefined on input line 117.
+LaTeX Warning: Citation 'Schmitt2024' on page 3 undefined on input line 122.
 
 
-LaTeX Warning: Citation 'Prümmer2024' on page 3 undefined on input line 120.
+LaTeX Warning: Citation 'Prümmer2024' on page 3 undefined on input line 125.
 
 
-LaTeX Warning: Citation 'Adler2023' on page 3 undefined on input line 120.
+LaTeX Warning: Citation 'Adler2023' on page 3 undefined on input line 125.
 
 
-LaTeX Warning: Citation 'Mohamed2024' on page 3 undefined on input line 120.
+LaTeX Warning: Citation 'Mohamed2024' on page 3 undefined on input line 125.
 
 
-Overfull \hbox (22.08568pt too wide) in paragraph at lines 120--121
+Overfull \hbox (22.08568pt too wide) in paragraph at lines 125--126
 []\TU/Montserrat(2)/m/n/10 Onderzoek toont dat security-awarenesstrainingen
  []
 
 
-Overfull \hbox (2.8237pt too wide) in paragraph at lines 120--121
+Overfull \hbox (2.8237pt too wide) in paragraph at lines 125--126
 \TU/Montserrat(2)/m/n/10 overwegend positieve effecten hebben, maar vaak
  []
 
 
-Overfull \hbox (16.88454pt too wide) in paragraph at lines 120--121
+Overfull \hbox (16.88454pt too wide) in paragraph at lines 125--126
 \TU/Montserrat(2)/m/n/10 derzoeksdesigns ([]). Niet-IT-personeel,
  []
 
 
-Overfull \hbox (2.19574pt too wide) in paragraph at lines 120--121
+Overfull \hbox (2.19574pt too wide) in paragraph at lines 125--126
 \TU/Montserrat(2)/m/n/10 die passen bij de hoge werkdruk in de zorg schaars
  []
 
 
-Underfull \hbox (badness 1226) in paragraph at lines 124--125
+Underfull \hbox (badness 1226) in paragraph at lines 129--130
 \TU/Montserrat(2)/m/n/10 inclusief smishing, een dominante aanvalsme-
  []
 
 
-Underfull \hbox (badness 1521) in paragraph at lines 124--125
+Underfull \hbox (badness 1521) in paragraph at lines 129--130
 \TU/Montserrat(2)/m/n/10 zien we dat sensibiliseringsaanpakken niet al-
  []
 
 
-Underfull \hbox (badness 1270) in paragraph at lines 124--125
+Underfull \hbox (badness 1270) in paragraph at lines 129--130
 \TU/Montserrat(2)/m/n/10 voldoende voorbereiden op de nieuwe GenAI-
  []
 
 
-Overfull \hbox (3.36235pt too wide) in paragraph at lines 135--143
+Overfull \hbox (3.36235pt too wide) in paragraph at lines 140--148
 \TU/Montserrat(2)/m/n/10 cente onderschepte en/of geslaagde phishingaan-
  []
 
 
-Overfull \hbox (2.26906pt too wide) in paragraph at lines 135--143
+Overfull \hbox (2.26906pt too wide) in paragraph at lines 140--148
 \TU/Montserrat(2)/m/n/10 en/of geslaagde recente phishingaanvallen bij Vla-
  []
 
 File: img/HOGENT_Logo_Pos_rgb.png Graphic file (type bmp)
 <img/HOGENT_Logo_Pos_rgb.png>
 [3]
-Overfull \hbox (2.2757pt too wide) in paragraph at lines 146--154
+Overfull \hbox (2.2757pt too wide) in paragraph at lines 151--159
 \TU/Montserrat(2)/m/n/10 derzoeken en testen of deze maatregelen afdoend
  []
 
 
-Overfull \hbox (1.92238pt too wide) in paragraph at lines 146--154
+Overfull \hbox (1.92238pt too wide) in paragraph at lines 151--159
 \TU/Montserrat(2)/m/n/10 Indien er geen verbeterpunten zijn wordt een test-
  []
 
 
-Overfull \hbox (2.66566pt too wide) in paragraph at lines 157--165
+Overfull \hbox (2.66566pt too wide) in paragraph at lines 162--170
 \TU/Montserrat(2)/m/n/10 werkte sensibiliseringsaanpakken omtrent GenAI-
  []
 
 
-Overfull \hbox (4.47234pt too wide) in paragraph at lines 179--187
+Overfull \hbox (4.47234pt too wide) in paragraph at lines 184--192
 \TU/Montserrat(2)/b/n/10 Deliverable: \TU/Montserrat(2)/m/n/10 Een uitgerolde e
 n gedocumenteerde
  []
 
 
-Overfull \hbox (5.429pt too wide) in paragraph at lines 190--198
+Overfull \hbox (5.429pt too wide) in paragraph at lines 195--203
 \TU/Montserrat(2)/b/n/10 Deliverable: \TU/Montserrat(2)/m/n/10 Er wordt een ana
 lyseverslag gemaakt
  []
 
 
-Overfull \hbox (7.04898pt too wide) in paragraph at lines 190--198
+Overfull \hbox (7.04898pt too wide) in paragraph at lines 195--203
 \TU/Montserrat(2)/b/n/10 Onderzoekstechnieken: \TU/Montserrat(2)/m/n/10 Statist
 ische toetsmetho-
  []
@@ -1868,22 +1868,22 @@ ische toetsmetho-
 File: img/gantt_agile.png Graphic file (type bmp)
 <img/gantt_agile.png>
 
-LaTeX Warning: Citation 'Prümmer2024' on page 4 undefined on input line 228.
+LaTeX Warning: Citation 'Prümmer2024' on page 4 undefined on input line 233.
 
 
-Overfull \hbox (18.9157pt too wide) in paragraph at lines 228--229
+Overfull \hbox (18.9157pt too wide) in paragraph at lines 233--234
 \TU/Montserrat(2)/m/n/10 wording rond phishing van circa 15% ([]),
  []
 
 File: img/HOGENT_Logo_Pos_rgb.png Graphic file (type bmp)
 <img/HOGENT_Logo_Pos_rgb.png>
 [4]
-Overfull \hbox (2.02234pt too wide) in paragraph at lines 233--234
+Overfull \hbox (2.02234pt too wide) in paragraph at lines 238--239
 []\TU/Montserrat(2)/m/n/10 Dit praktijkgericht onderzoeksvoorstel biedt Vl-
  []
 
 
-LaTeX Warning: Empty bibliography on input line 241.
+LaTeX Warning: Empty bibliography on input line 246.
 
 (LescurGuillaume_Bachelorproefvoorstel_2026.ent
 LaTeX Font Info:    Font shape `TU/FiraMath(2)/m/n' will be
@@ -1925,9 +1925,6 @@ L3 programming layer <2025-12-24>
 
 LaTeX Warning: There were undefined references.
 
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
 Package rerunfilecheck Info: File `LescurGuillaume_Bachelorproefvoorstel_2026.o
 ut' has not changed.
 (rerunfilecheck)             Checksum: 0447C490644881727C288550731B54EB;1442.
@@ -1942,10 +1939,10 @@ _2026.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 27999 strings out of 402987
- 526229 string characters out of 5448523
- 1636564 words of memory out of 5000000
- 56341 multiletter control sequences out of 15000+600000
+ 28000 strings out of 402987
+ 526238 string characters out of 5448523
+ 1637675 words of memory out of 5000000
+ 56342 multiletter control sequences out of 15000+600000
  631817 words of font info for 112 fonts, out of 8000000 for 9000
  1351 hyphenation exceptions out of 8191
  101i,12n,121p,1792b,3955s stack positions out of 10000i,1000n,20000p,200000b,200000s
